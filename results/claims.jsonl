@@ -1,0 +1,32 @@
+{"claim_id": "1ac36f4f7b1e1a55", "tool": "auto_research", "args": {"topic": "alpha_effect", "L": 2, "N": 8, "T": 4, "p": [0.05, 0.25], "b": 8, "v": 5}, "ts": "2026-12-16 16:31:02"}
+{"claim_id": "bf82053b313ada53", "tool": "minimize_counterexample", "args": {"L": 3, "N": 6, "T": 2, "p": [0.02, 0.1, 0.3], "b": 5, "v": 2}, "ts": "2026-12-16 16:31:02"}
+{"claim_id": "e92440e5670430c4", "tool": "minimize_counterexample", "args": {"L": 3, "N": 8, "T": 3, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.0}, "ts": "2026-12-16 16:31:05"}
+{"claim_id": "1ac36f4f7b1e1a55", "tool": "auto_research", "args": {"topic": "alpha_effect", "L": 2, "N": 8, "T": 4, "p": [0.05, 0.25], "b": 8, "v": 5}, "ts": "2026-12-16 16:32:06"}
+{"claim_id": "5541161381ce8d45", "tool": "minimize_counterexample", "args": {"L": 3, "N": 6, "T": 2, "p": [0.02, 0.1, 0.3], "b": 5, "v": 2}, "ts": "2026-12-16 16:32:06"}
+{"claim_id": "0cada6e68abe7157", "tool": "minimize_counterexample", "args": {"L": 3, "N": 8, "T": 3, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.0}, "ts": "2026-12-16 16:32:08"}
+{"claim_id": "663f7867cbc0e363", "tool": "auto_research", "args": {"topic": "age_composition", "L": 3, "N": 10, "T": 8, "lam": 4}, "ts": "2026-12-16 16:32:13"}
+{"claim_id": "eb73f268709ce1a5", "tool": "minimize_counterexample", "args": {"L": 3, "N": 8, "T": 3, "lam": 4, "b": 5, "h": 1, "v": 2, "alpha": 0.0}, "ts": "2026-12-16 16:32:32"}
+{"claim_id": "4db5ab761051d899", "tool": "structure_check", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.9, "T": 8}, "ts": "2026-12-16 16:32:51"}
+{"claim_id": "eb73f268709ce1a5", "tool": "minimize_counterexample", "args": {"L": 3, "N": 8, "T": 3, "lam": 4, "b": 5, "h": 1, "v": 2, "alpha": 0.0}, "ts": "2026-12-16 16:33:30"}
+{"claim_id": "eb73f268709ce1a5", "tool": "minimize_counterexample", "args": {"L": 3, "N": 8, "T": 3, "lam": 4, "b": 5, "h": 1, "v": 2, "alpha": 0.0}, "ts": "2026-12-16 16:33:45"}
+{"claim_id": "1ac36f4f7b1e1a55", "tool": "auto_research", "args": {"topic": "alpha_effect", "L": 2, "N": 8, "T": 4, "p": [0.05, 0.25], "b": 8, "v": 5}, "ts": "2026-12-16 16:36:36"}
+{"claim_id": "5541161381ce8d45", "tool": "minimize_counterexample", "args": {"L": 3, "N": 6, "T": 2, "p": [0.02, 0.1, 0.3], "b": 5, "v": 2}, "ts": "2026-12-16 16:36:36"}
+{"claim_id": "84faea8da6b9c5e9", "tool": "counterexample_search", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.0, "T": 8}, "ts": "2026-12-17 15:18:28"}
+{"claim_id": "4db5ab761051d899", "tool": "structure_check", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.9, "T": 8}, "ts": "2026-12-17 15:18:28"}
+{"claim_id": "84faea8da6b9c5e9", "tool": "counterexample_search", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.0, "T": 8}, "ts": "2026-12-17 15:58:58"}
+{"claim_id": "4db5ab761051d899", "tool": "structure_check", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.9, "T": 8}, "ts": "2026-12-17 15:58:58"}
+{"claim_id": "1ac36f4f7b1e1a55", "tool": "auto_research", "args": {"topic": "alpha_effect", "L": 2, "N": 8, "T": 4, "p": [0.05, 0.25], "b": 8, "v": 5}, "ts": "2026-12-17 16:01:51"}
+{"claim_id": "5541161381ce8d45", "tool": "minimize_counterexample", "args": {"L": 3, "N": 6, "T": 2, "p": [0.02, 0.1, 0.3], "b": 5, "v": 2}, "ts": "2026-12-17 16:01:51"}
+{"claim_id": "84faea8da6b9c5e9", "tool": "counterexample_search", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.0, "T": 8}, "ts": "2026-12-17 16:02:11"}
+{"claim_id": "84faea8da6b9c5e9", "tool": "counterexample_search", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.0, "T": 8}, "ts": "2026-12-17 16:07:02"}
+{"claim_id": "4db5ab761051d899", "tool": "structure_check", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.9, "T": 8}, "ts": "2026-12-17 16:07:03"}
+{"claim_id": "84faea8da6b9c5e9", "tool": "counterexample_search", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.0, "T": 8}, "ts": "2026-12-17 16:09:48"}
+{"claim_id": "4db5ab761051d899", "tool": "structure_check", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.9, "T": 8}, "ts": "2026-12-17 16:09:49"}
+{"claim_id": "84faea8da6b9c5e9", "tool": "counterexample_search", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.0, "T": 8}, "ts": "2026-12-17 16:13:03"}
+{"claim_id": "4db5ab761051d899", "tool": "structure_check", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.9, "T": 8}, "ts": "2026-12-17 16:13:03"}
+{"claim_id": "84faea8da6b9c5e9", "tool": "counterexample_search", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.0, "T": 8}, "ts": "2026-12-17 16:13:50"}
+{"claim_id": "4db5ab761051d899", "tool": "structure_check", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.9, "T": 8}, "ts": "2026-12-17 16:13:51"}
+{"claim_id": "1ac36f4f7b1e1a55", "tool": "auto_research", "args": {"topic": "alpha_effect", "L": 2, "N": 8, "T": 4, "p": [0.05, 0.25], "b": 8, "v": 5}, "ts": "2026-12-28 14:35:48"}
+{"claim_id": "5541161381ce8d45", "tool": "minimize_counterexample", "args": {"L": 3, "N": 6, "T": 2, "p": [0.02, 0.1, 0.3], "b": 5, "v": 2}, "ts": "2026-12-28 14:35:48"}
+{"claim_id": "84faea8da6b9c5e9", "tool": "counterexample_search", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.0, "T": 8}, "ts": "2026-12-28 14:36:17"}
+{"claim_id": "4db5ab761051d899", "tool": "structure_check", "args": {"L": 3, "N": 10, "lam": 4, "p": [0.02, 0.1, 0.3], "b": 5, "h": 1, "v": 2, "alpha": 0.9, "T": 8}, "ts": "2026-12-28 14:36:17"}
